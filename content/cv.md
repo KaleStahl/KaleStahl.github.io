@@ -18,13 +18,10 @@ These are works that aren't worthy of publishing, but could be fun to read if yo
 **Undergraduate Honors Thesis**: *"On the Factorization Method for Inverse Scattering Problems"* [[pdf]](/files/Factorization%20Method.pdf)
 
 ### Lecture Notes
-These are notes I either typed up while in class or to help document what we covered in meetings with my [Directed Reading Program](https://sites.google.com/view/purdue-drp/home?authuser=0) students. Most of them are useful enough, and I just love LaTeX so sometimes I need an excuse to type math.
+These are notes I either typed up while in class or to help document what we covered in meetings with my [Directed Reading Program](https://sites.google.com/view/purdue-drp/home?authuser=0) students.
 
-- Lecture Notes on Sobolev Inequalities [[pdf]](/files/GMT%20Lecture.pdf)
-- Lecture Notes on Bipolar Green's Functions [[pdf]](/files/bipolarGreen.pdf)
 - Lecture Notes on Discrete Mathematics [[pdf]](/files/discrete.pdf)
 - Notes on Lie Algebras for Mathematical Physics [[pdf]](/files/DRP_Fall_2025.pdf)
-- Some Notes on Scattering Resonances [[pdf]](/files/scatteringresonances.pdf)
 
 ### Purdue Qualifying Exam Study Materials
 These are probably some of the documents that I have spent the most time on. Each has a pretty detailed set of notes along with many worked Qualifying Exam problems. All of them have helped people (including me) pass quals, so maybe a future Purdue student could find them useful if I archive them here.
@@ -60,6 +57,7 @@ These are probably some of the documents that I have spent the most time on. Eac
 
 ### Previous
 
+- [Jul 31-Aug 2, 2026] Summer Informal Regional Functional Analysis Seminar (SUMIRFAS) at Texas A&M University
 - [Apr 13-14, 2024] Kansas Mathematics Graduate Student Conference (Spring '24) at KSU
 - [Nov 18, 2023] Kansas Honors Connections Conference at Emporia State University
 - [Nov 3-4, 2023] 19th Prairie Analysis Seminar at KSU
