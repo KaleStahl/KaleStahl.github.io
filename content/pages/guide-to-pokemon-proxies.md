@@ -60,8 +60,8 @@ Printed proxies are my first choice when proxying a retro deck that I'm not sold
 ## 3: High Quality Proxies
 
 {{< pros-cons
-  pros="Can feel almost identical to real cards when sleeved and played|Useful for decks which mix real cards and proxies"
+  pros="Can feel almost identical to real cards when sleeved and played|Useful for decks which mix real cards and proxies|Nice substitute to older cards which are insanely expensive"
   cons="Costs much more and requires specific paper and printers|Takes much more time|Quality still depends on your access to quality card scans"
 >}}
 
-This is the big one. These proxies are as close to real cards as you can get. The print quality is good and they feel like real cards when sleeved. The only issue, is that they require a TON of work and equipment. Because of this, it can often be easier to 
+This is the big one. These proxies are as close to real cards as you can get. The print quality is good and they feel like real cards when sleeved. The only issue, is that they require a TON of work and equipment. Because of this, it can often be easier to leave the work to people who specialize in making proxies.
