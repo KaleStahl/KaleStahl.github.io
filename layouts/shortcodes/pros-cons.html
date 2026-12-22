@@ -1,0 +1,18 @@
+<div class="pros-cons-box">
+  <section class="pros-cons-column pros-column">
+    <h3>Pros</h3>
+    <ul>
+      {{- range (split (.Get "pros") "|") }}
+      <li>{{ . | markdownify }}</li>
+      {{- end }}
+    </ul>
+  </section>
+  <section class="pros-cons-column cons-column">
+    <h3>Cons</h3>
+    <ul>
+      {{- range (split (.Get "cons") "|") }}
+      <li>{{ . | markdownify }}</li>
+      {{- end }}
+    </ul>
+  </section>
+</div>

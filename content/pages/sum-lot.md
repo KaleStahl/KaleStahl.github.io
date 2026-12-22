@@ -1,6 +1,8 @@
 ---
 title: A Beginner's Guide to the Sun \& Moon through Lost Thunder Format
 author: Kale Stahl
+posted: 2025-11-26
+updated: 2026-12-08
 categories:
   - Retro Pokemon TCG
   - Deck Showcase

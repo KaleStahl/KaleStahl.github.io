@@ -1,0 +1,78 @@
+{{ partial "header.html" . }}
+
+<main class="blog">
+  <header class="blog-intro">
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+  </header>
+
+  {{ $posts := (site.GetPage "/pages").RegularPages.ByTitle }}
+  {{ $tags := slice }}
+  {{ range $posts }}
+    {{ range .Params.tags }}
+      {{ $tags = $tags | append . }}
+    {{ end }}
+  {{ end }}
+
+  <section class="blog-tools" aria-label="Search and filter posts">
+    <div class="blog-search">
+      <label for="blog-search">Search posts</label>
+      <input id="blog-search" type="search" placeholder="Search titles, tags, or excerpts..." autocomplete="off">
+    </div>
+    <div class="blog-sort">
+      <label for="blog-sort">Sort by</label>
+      <select id="blog-sort">
+        <option value="updated">Recently updated</option>
+        <option value="posted">Date posted</option>
+        <option value="title">Title</option>
+      </select>
+    </div>
+  </section>
+
+  <section class="blog-filter" aria-label="Filter posts by tag">
+    <span class="blog-filter-label">Tags:</span>
+    <button class="blog-tag is-active" type="button" data-tag="">All</button>
+    {{ range ($tags | uniq | sort) }}
+      <button class="blog-tag" type="button" data-tag="{{ . | lower }}">{{ . }}</button>
+    {{ end }}
+  </section>
+
+  <p id="blog-result-count" class="blog-result-count" aria-live="polite"></p>
+
+  <section id="blog-post-list" class="blog-post-list" aria-label="Posts">
+    {{ range $posts }}
+      {{ $searchText := printf "%s %s %s" .Title (.Summary | plainify) (delimit .Params.tags " ") }}
+      {{ $posted := .Params.posted | time.Format "2006-01-02" }}
+      {{ $updated := .Params.updated | time.Format "2006-01-02" }}
+      <article class="blog-card"
+        data-title="{{ .Title | lower }}"
+        data-search="{{ $searchText | lower }}"
+        data-tags="{{ delimit .Params.tags "|" | lower }}"
+        data-posted="{{ $posted }}"
+        data-updated="{{ $updated }}">
+        <h2><a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a></h2>
+        <div class="blog-dates">
+          <span>Posted <time datetime="{{ $posted }}">{{ .Params.posted | time.Format "January 2, 2006" }}</time></span>
+          <span>Updated <time datetime="{{ $updated }}">{{ .Params.updated | time.Format "January 2, 2006" }}</time></span>
+        </div>
+        {{ with .Summary }}
+          <p class="blog-summary">{{ . | plainify | truncate 220 }}</p>
+        {{ end }}
+        {{ with .Params.tags }}
+          <div class="blog-card-tags" aria-label="Tags">
+            {{ range . }}
+              <button class="blog-tag blog-tag-small" type="button" data-tag="{{ . | lower }}">{{ . }}</button>
+            {{ end }}
+          </div>
+        {{ end }}
+        <a class="blog-read-more" href="{{ .RelPermalink }}">Read post <span aria-hidden="true">&rarr;</span></a>
+      </article>
+    {{ end }}
+  </section>
+
+  <p id="blog-empty" class="blog-empty" hidden>No posts match those filters.</p>
+  <noscript><p>Enable JavaScript to search, filter, and sort these posts.</p></noscript>
+</main>
+
+<script src="{{ "js/blog.js" | relURL }}" defer></script>
+{{ partial "footer.html" . }}

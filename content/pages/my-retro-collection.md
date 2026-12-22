@@ -1,6 +1,8 @@
 ---
 title: Retro Pokemon Deck Collecting
 author: Kale Stahl
+posted: 2026-04-27
+updated: 2026-05-14
 categories:
   - Retro Pokemon TCG
   - Guide

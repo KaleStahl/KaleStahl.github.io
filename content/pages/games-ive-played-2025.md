@@ -1,6 +1,8 @@
 ---
 title: Some Thoughts on Video Games I've Played in 2025
 author: Kale Stahl
+posted: 2025-12-01
+updated: 2026-04-27
 categories:
   - Video games
 tags:
