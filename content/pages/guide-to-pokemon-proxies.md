@@ -2,7 +2,7 @@
 title: A Guide to Making Pokemon Proxies
 author: Kale Stahl
 posted: 2024-04-27
-updated: 2026-12-21
+updated: 2026-12-22
 categories:
   - Retro Pokemon TCG
   - Guide
@@ -26,7 +26,7 @@ I primarily use proxies for my extensive [retro deck collection](my-retro-collec
 
 ---
 
-# How to make Proxies
+# Types of Proxies
 There are three main ways people make proxies:
 - **1:** Use a random placeholder card/backwards card in place of the desired card.
 - **2:** Print a low quality image, print it out on plain paper and stick it in front of a basic energy card in a sleeve.
@@ -62,8 +62,12 @@ This method takes more time, but means you don't have to remember what you said 
  - **[Pokemon Proxies](https://www.pokemonproxies.com/):** A collection of translated cards which have not be released in English yet. It doesn't have the breadth of the other sites, but is a great resource if you want to proxy cards that haven't been released yet.
 
 These resources make it quick, cheap, and easy to make decent quality proxy cards for playing with your friends or testing new decks. Despite their ease of creation, they still can feel noticeably different from non-proxies if used in a deck. When competing in anything with stakes, I recommend only using very high quality proxies when mixed with real cards or proxying the entire deck. It should also be noted that printed proxy cards end up being quite a bit thicker than standard cards, and thus can have problems fitting in spaces which are designed to fit 60 cards perfectly; such as my favorite [Perfect Fit Deckboxes](https://burgertokens.com/products/perfect-fit-deckboxes) from [my retro article](my-retro-collection.md). 
+<p align="center">
+  <img src = "/Retro Decks/printed proxies.JPG" width="700" class="center" />
+  *Some printed proxies in my retro decks. The left is the real card, and the right is the printed proxy.*
+</p>
 
-Printed proxies are my first choice when proxying a retro deck that I'm not sold on building forever. They are low commitment and easy to make, but they don't look great when mixed with real cards.
+Printed proxies are my first choice when proxying a retro deck that I'm not sold on building forever. They are low commitment and easy to make, but they don't look or feel great when mixed with real cards.
 
 ## 3: High Quality Proxies
 
@@ -73,10 +77,73 @@ Printed proxies are my first choice when proxying a retro deck that I'm not sold
 >}}
 
 This is the big one. These proxies are as close to real cards as you can get. The print quality is good and they feel like real cards when sleeved. The only issue, is that they require a TON of work and equipment. Because of this, it can often be easier to leave the work to people who specialize in making proxies. 
+<p align="center">
+  <img src = "/Retro Decks/high quality proxies.JPG" width="700" class="center" />
+  *A real holo ultra rare next to the WCS version and a high quality proxy.*
+</p>
 
 If this doesn't immediately force you back to another proxy method, I will explain what I have discovered in my year or so of making high quality proxies.
 
-### Printers
+---
+
+# Making High Quality Proxies
+
+## Acquiring Card Images
+
+
+## Paper
+
+The paper is by far the most important part in printing high quality proxies. While print quality helps with the look of the cards, that doesn't matter if the cards themselves don't feel and shuffle correctly. There are few options for paper, and I will lay out their pros and cons so you can decide what works best for you.
+
+### Standard Cardstock
+{{< pros-cons
+  pros="Relatively cheap|Easy to print on with standard printers"
+  cons="Poor print quality| Very hard to mimic the feel of real cards"
+>}}
+
+Standard Cardstock is cheap and easy to acquire and print, but finding the proper thickness and good quality front is very difficult. I have tried weights from 90 pound to 110 pound cardstock, and it always felt either too thick or thin. They also didn't have a top coating on then and never quite shuffled correctly, having a clearly different stiffness than official cards.  
+
+Printing on cardstock is also rather simple and does not require any fancy printers, but this is a double-edge sword in of itself. Since the cardstock is designed to be easy to print on, they do not have nearly as nice fronts as other specialty papers and lead to faded colors and color bleeding.
+
+I do not recommend this method unless you already have a perfect cardstock which you know works for your needs.
+
+### Vinyl Sticker Paper
+{{< pros-cons
+  pros="Good Print quality|Able to feel similar or identical to real cards|Allows for holographic or special patterned cards"
+  cons="Difficult to cut and stick precisely| Needs very specific printer settings|Vinyl has tendency to show scratches and scuffs"
+>}}
+
+This method works significantly better than cardstock alone. I have tried both holographic and matte sticker paper, and have listed the best ones I have bound below.
+- **Holographic:** [QiXin Holographic Sticker Paper](amazon.com/dp/B093F2D7DW?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_6) The holographic paper seems to work better for Magic cards which are mostly darker colored. In my experience with Pokemon, it produced very dark and washed out cards which were hard to read with the shiny backing. I'm sure there are better ways to print holographic proxies, but I never went past the surface level and decided that this is not my favorite.
+<p align="center">
+  <img src = "/Retro Decks/holo sticker proxies.JPG" width="700"/>
+  *A World Championship Absol ex next to the holo sticker proxy.*
+</p>
+
+
+- **Matte:** [Joyeza Vinyl Matte Sticker Paper](https://www.amazon.com/dp/B082ZDZ894?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1&th=1)
+The matte paper worked much better. You could print on it like standard semi-gloss paper, and the colors matched very well. Sometimes the colors look lighter than they should and the details get blurry, but overall it is a very good end product for the relatively small amount of work needed.
+<p align="center">
+  <img src = "/Retro Decks/matte sticker proxies.JPG" width="700" class="center" />
+  *Real non-holo cards next to their matte sticker counterparts.*
+</p>
+
+
+Once you have printed your stickers, you have a few options on what to stick them to. I started by sticking them to the leftover thinner 90 pound cardstock I had, but they still had some issues with the stiffness. A better solution I have found is to just stick them onto to old bulk cards. They do end up being quite a bit thicker than standard cards, but they also maintain the proper stiffness. Unlike printed proxies, they also are permanently attached to the card, so it is much easier to desleeve and resleeve them.
+
+Using matte sticker proxies would be my recommendation if you want higher quality proxies than regular printer paper, but don't want to shell out for a nice printer and specialty paper.
+
+### Specialty Proxy Paper
+{{< pros-cons
+  pros="Feels almost identical to real cards|Top-tier print and color quality"
+  cons="Expensive|Not able to print on all printers|Printing can take significantly longer than other methods"
+>}}
+
+This is the best method, but also the most expensive and time consuming. The idea is to find paper specifically made for proxy trading cards. These papers are usually very thick and have a glossy top coating, meaning not all printers can print them without special settings. 
+
+There are many companies that sell this type of paper, and I am by no means an expert. The paper I use comes from [Proxyjak](https://proxyjak.com/) since they are close to me and get here very quickly. Many places can also sell pre-cut cardstock if that is of interest to you. I recommend learning about the capabilities of your printer and researching what it can handle before you buy paper.
+
+## Printers
 
 If you are going to print proxies, you obviously need a printer. This doesn't necessarily mean you need to own one. When I was in undergrad, I used to use the printer in the math building to print off large sets of proxies if I had leftover printer money. This can work great for proxies on regular paper, but higher quality proxies often need special paper and settings that you may not be able to change unless you have your own printer.
 
@@ -86,28 +153,4 @@ From my research, you want a printer meant for photos. An office station can be 
 
 I ended up settling on a refurbished Epson ET-3940 directly from Epson. It was half of the price of a new one, and I really liked the idea of the EcoTank series using refillable ink bottles rather than cartridges since I was planning on using it to print a metric crap-ton of color proxies.
 
-### Paper
-
-#### Standard Cardstock
-
-Standard Cardstock is cheap and easy to acquire and print, but finding the proper thickness and good quality front is very difficult. I have tried weights from 90 pound to 110 pound cardstock, and it always felt either too thick or thin. They also didn't have a top coating on then and never quite shuffled correctly, having a clearly different stiffness than official cards.  
-
-Printing on cardstock is also rather simple and does not require any fancy printers, but this is a double-edge sword in of itself. Since the cardstock is designed to be easy to print on, they do not have nearly as nice fronts as other specialty papers and lead to faded colors and color bleeding.
-
-I do not recommend this method unless you already have a perfect cardstock which you know works for your needs.
-
-#### Vinyl Sticker Paper
-
-This method works significantly better than cardstock alone. I have tried both holographic and matte sticker paper, and have listed the best ones I have bound below.
-- **Holographic:** [QiXin Holographic Sticker Paper](amazon.com/dp/B093F2D7DW?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_6)
-- **Matte:** [Joyeza Vinyl Matte Sticker Paper](https://www.amazon.com/dp/B082ZDZ894?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1&th=1)
-
-The holographic paper seems to work better for Magic cards which are mostly darker colored, but in my experience produced very dark and washed out cards which were hard to read with the shiny backing. I'm sure there are better ways to print holographic proxies, but I never went past the surface level and decided that this is not my favorite.
-
-The matte paper worked much better. You could print on it like standard semi-gloss paper, and the colors matched very well. Sometimes the colors look lighter than they should and the details get blurry, but overall it is a very good end product for the relatively small amount of work needed.
-
-Once you have printed your stickers, you have a few options on what to stick them to. I started by sticking them to the leftover thinner 90 pound cardstock I had, but they still had some issues with the stiffness. A better solution I have found is to just stick them onto to old bulk cards. They do end up being quite a bit thicker than standard cards, but they also maintain the proper stiffness. Unlike printed proxies, they also are permanently attached to the card, so it is much easier to desleeve and resleeve them.
-
-Using matte sticker proxies would be my recommendation if you want higher quality proxies than regular printer paper, but don't want to shell out for a nice printer and specialty paper.
-
-#### Specialty Proxy Paper
+## Cutting and Trimming
